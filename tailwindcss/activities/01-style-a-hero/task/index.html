@@ -1,22 +1,51 @@
+
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Tailwind hero solution</title>
+    <title>Tailwind Hero Section</title>
+
     <script src="https://cdn.tailwindcss.com"></script>
   </head>
-  <body>
+
+  <body class="bg-black text-white">
+
     <main>
-      <section>
-        <p>Electric sedan</p>
-        <h1>Model 3</h1>
-        <p>Meet a car made for everyday travel.</p>
-        <div>
-          <button type="button">Explore</button>
-          <button type="button">Details</button>
+      <section class="text-center pt-24">
+
+        <p class="text-sm font-bold uppercase tracking-wider">
+          Electric Sedan
+        </p>
+
+        <h1 class="text-5xl font-semibold mt-4">
+          Model 3
+        </h1>
+
+        <p class="text-lg mt-4">
+          Meet a car made for everyday travel.
+        </p>
+
+        <div class="flex justify-center gap-3 mt-8">
+
+          <button
+            type="button"
+            class="bg-red-600 text-white px-6 py-3 rounded font-medium"
+          >
+            Explore
+          </button>
+
+          <button
+            type="button"
+            class="bg-white text-black px-6 py-3 rounded font-medium"
+          >
+            Details
+          </button>
+
         </div>
+
       </section>
     </main>
+
   </body>
 </html>
