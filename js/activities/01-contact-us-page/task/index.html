@@ -1,39 +1,64 @@
+
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Contact us — Student task</title>
+    <title>Contact Us</title>
+
     <script src="https://cdn.tailwindcss.com"></script>
     <script defer src="main.js"></script>
   </head>
-  <body>
-    <main>
-      <h1>Contact us</h1>
-      <!-- TODO: Style the page with Tailwind utility classes. -->
+
+  <body class="bg-gray-100">
+
+    <main class="max-w-md mx-auto mt-20 bg-white p-6 rounded-lg shadow">
+
+      <h1 class="text-2xl font-bold mb-5">Contact Us</h1>
+
       <form id="contact-form">
+
         <label for="email">Email</label>
         <input
           id="email"
-          name="email"
           type="email"
-          autocomplete="email"
           required
-        />
+          placeholder="Enter your email"
+          class="w-full border p-2 rounded mb-4"
+        >
 
         <label for="message">Message</label>
-        <textarea id="message" name="message" rows="5" required></textarea>
+        <textarea
+          id="message"
+          rows="5"
+          required
+          placeholder="Write your message"
+          class="w-full border p-2 rounded mb-4"
+        ></textarea>
 
-        <button type="submit">Submit</button>
+        <button
+          type="submit"
+          class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700"
+        >
+          Submit
+        </button>
+
       </form>
-      <!-- TODO: In main.js, handle submission, show the values, hide the form,
-           and reveal this confirmation. Prevent the page from reloading. -->
-      <section id="confirmation" hidden aria-live="polite">
-        <h2>The following details have been sent:</h2>
+
+      <section id="confirmation" hidden>
+
+        <h2 class="text-xl font-bold text-green-600 mt-4">
+          Details Submitted!
+        </h2>
+
         <p>Email: <span id="sent-email"></span></p>
+
         <p>Message:</p>
         <p id="sent-message"></p>
+
       </section>
+
     </main>
+
   </body>
 </html>
