@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Coin Maze Upgrade — Student task</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="main.js"></script>
+  </head>
+  <body class="bg-slate-900 p-6 text-white">
+    <main class="mx-auto max-w-xl">
+      <div class="flex items-center justify-between gap-4">
+        <h1 id="level-name" class="text-3xl font-bold"></h1>
+        <!-- TODO: Add a level_3 option after creating levels/level_3.json. -->
+        <select id="level-select" class="bg-slate-800 p-2">
+          <option value="level_1">Level 1</option>
+          <option value="level_2">Level 2</option>
+        </select>
+      </div>
+      <p class="my-3">
+        Use W A S D to move. Collect all coins, then reach the green exit.
+      </p>
+      <p class="mb-3 text-slate-300">
+        Student task: follow the TODOs in main.js to add a frozen third level
+        and bombs. The new artwork is already in assets/.
+      </p>
+      <div
+        id="board"
+        class="grid grid-cols-10 overflow-hidden rounded border-4 border-slate-700"
+        aria-label="Coin maze game board"
+      ></div>
+      <p id="status" class="mt-4" aria-live="polite"></p>
+      <button
+        id="restart"
+        class="mt-4 rounded bg-amber-400 px-4 py-2 text-black"
+        type="button"
+      >
+        Play again
+      </button>
+    </main>
+  </body>
+</html>

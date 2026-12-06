@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>05-coin-maze</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="main.js"></script>
+  </head>
+  <body class="bg-slate-900 text-white p-6">
+    <main class="mx-auto max-w-xl">
+      <!-- Level Selection Menu -->
+      <div class="flex justify-between items-center">
+        <h1 class="text-3xl font-bold">Level Name</h1>
+        <select id="level-select" class="bg-slate-800 p-2">
+          <option value="level_1">Level 1</option>
+          <option value="level_2">Level 2</option>
+        </select>
+      </div>
+
+      <!-- Helper Text -->
+      <p class="my-3 text-gray-200">
+        Use W A S D to move the player. Collect all coins, then reach the green
+        exit.
+      </p>
+
+      <!-- Level Board -->
+      <div
+        id="board"
+        class="grid grid-cols-3 overflow-hidden border-4 border-slate-700"
+      >
+      </div>
+
+      <!-- Game Status -->
+      <div class="my-3">
+        <p class="font-semibold text-sm">Game status</p>
+        <p class="text-gray-300 font-light text-sm">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Atque,
+          obcaecati.
+        </p>
+        <button class="bg-amber-400 px-4 py-2 rounded text-black mt-4">
+          Play Again
+        </button>
+      </div>
+    </main>
+  </body>
+</html>

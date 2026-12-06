@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact us — Worked solution</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="main.js"></script>
+  </head>
+  <body class="bg-slate-100 p-6 text-slate-900">
+    <main class="mx-auto max-w-lg rounded-lg bg-white p-6 shadow">
+      <h1 class="mb-6 text-3xl font-bold">Contact us</h1>
+      <form id="contact-form">
+        <label for="email" class="mb-2 block font-semibold">Email</label>
+        <input
+          id="email"
+          name="email"
+          type="email"
+          autocomplete="email"
+          required
+          class="mb-4 w-full rounded border border-slate-300 p-3"
+        />
+
+        <label for="message" class="mb-2 block font-semibold">Message</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="5"
+          required
+          class="mb-4 w-full rounded border border-slate-300 p-3"
+        ></textarea>
+
+        <button
+          type="submit"
+          class="rounded bg-blue-600 px-5 py-3 font-semibold text-white hover:bg-blue-700"
+        >
+          Submit
+        </button>
+      </form>
+      <section id="confirmation" hidden aria-live="polite">
+        <h2 class="mb-4 text-xl font-semibold">
+          The following details have been sent:
+        </h2>
+        <p class="mb-3 break-words">Email: <span id="sent-email"></span></p>
+        <p class="font-semibold">Message:</p>
+        <p id="sent-message" class="whitespace-pre-wrap break-words"></p>
+      </section>
+    </main>
+  </body>
+</html>

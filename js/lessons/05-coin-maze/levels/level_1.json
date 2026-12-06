@@ -1,0 +1,7 @@
+{
+  "images": {
+    "floor": "assets/floor.png",
+    "wall": "assets/wall.png"
+  },
+  "maze": ["..#", ".#.", "#.."]
+}

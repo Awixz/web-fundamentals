@@ -1,0 +1,19 @@
+{
+  "name": "Sandy Passage",
+  "images": {
+    "floor": "assets/floor.png",
+    "wall": "assets/wall.png",
+    "player": "assets/player.png",
+    "coin": "assets/coin.png",
+    "exit": "assets/exit.png"
+  },
+  "maze": [
+    "##########",
+    "#P..#...C#",
+    "#.#.#.##.#",
+    "#.#...#..#",
+    "#.###.#.##",
+    "#...C...E#",
+    "##########"
+  ]
+}
