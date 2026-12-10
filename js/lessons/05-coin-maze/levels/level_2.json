@@ -1,7 +1,11 @@
 {
+  "name": "Winding Passage",
   "images": {
     "floor": "assets/mossy-floor.png",
-    "wall": "assets/mossy-wall.png"
+    "wall": "assets/mossy-wall.png",
+    "player": "assets/player.png",
+    "coin": "assets/coin.png",
+    "exit": "assets/exit.png"
   },
-  "maze": ["..#", ".#.", "###"]
+  "maze": [".P.", "C#C", "###"]
 }
