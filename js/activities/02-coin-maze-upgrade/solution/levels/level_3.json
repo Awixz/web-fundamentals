@@ -1,0 +1,20 @@
+{
+  "name": "Frozen Passage",
+  "images": {
+    "floor": "assets/cold-floor.png",
+    "wall": "assets/cold-wall.png",
+    "player": "assets/player.png",
+    "coin": "assets/coin.png",
+    "exit": "assets/exit.png",
+    "bomb": "assets/bomb.png"
+  },
+  "maze": [
+    "##########",
+    "#P..B...C#",
+    "#.#.##.#.#",
+    "#C#....#.#",
+    "#.##B#...#",
+    "#....C.BE#",
+    "##########"
+  ]
+}
