@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Activity 03: Three-number calculator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="main.js"></script>
+  </head>
+  <body class="bg-gray-100 p-6">
+    <main class="mx-auto max-w-md">
+      <h1 class="mb-2 text-2xl font-bold">Three-number calculator</h1>
+      <p id="calculation-order" class="mb-4">
+        Calculate left to right: use the first result with the third number. For
+        example, 2 + 3 * 4 gives 20.
+      </p>
+      <form id="calc" class="grid gap-2" aria-describedby="calculation-order">
+        <label for="num1">First number</label>
+        <input
+          id="num1"
+          type="number"
+          step="any"
+          required
+          class="border-2 p-2"
+        />
+
+        <label for="op">First operation</label>
+        <select id="op" class="border-2 p-2">
+          <option value="+">Add (+)</option>
+          <option value="-">Subtract (-)</option>
+          <option value="*">Multiply (*)</option>
+          <option value="/">Divide (/)</option>
+        </select>
+
+        <label for="num2">Second number</label>
+        <input
+          id="num2"
+          type="number"
+          step="any"
+          required
+          class="border-2 p-2"
+        />
+
+        <label for="op2">Second operation</label>
+        <select id="op2" class="border-2 p-2">
+          <option value="+">Add (+)</option>
+          <option value="-">Subtract (-)</option>
+          <option value="*">Multiply (*)</option>
+          <option value="/">Divide (/)</option>
+        </select>
+
+        <label for="num3">Third number</label>
+        <input
+          id="num3"
+          type="number"
+          step="any"
+          required
+          class="border-2 p-2"
+        />
+
+        <button type="submit" class="mt-3 bg-blue-600 p-2 text-white">
+          Calculate
+        </button>
+      </form>
+      <p id="out" class="mt-4 text-lg font-semibold" role="status"></p>
+    </main>
+  </body>
+</html>
